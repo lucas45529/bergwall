@@ -1,0 +1,1 @@
+var e=`/bergwall/_astro/110110-quer.D4Uj9F6F.avif`;export{e as default};

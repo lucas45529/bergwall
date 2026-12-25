@@ -1,0 +1,1 @@
+var e=`/bergwall/_astro/100100-hoch.CnEtwkI3.avif`;export{e as default};

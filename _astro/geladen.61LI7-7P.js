@@ -1,0 +1,1 @@
+var e=e=>new Promise((t,n)=>{e.complete?e.naturalWidth?t():n(Error(e.currentSrc)):(e.addEventListener(`load`,()=>t(),{once:!0}),e.addEventListener(`error`,()=>n(Error(e.currentSrc)),{once:!0}))});export{e as t};
