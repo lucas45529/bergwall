@@ -1,1 +1,0 @@
-var e=`/bergwall/_astro/111110-quer.BADskeCp.avif`;export{e as default};

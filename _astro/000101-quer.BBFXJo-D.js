@@ -1,1 +1,0 @@
-var e=`/bergwall/_astro/000101-quer.CafZ3Nox.avif`;export{e as default};

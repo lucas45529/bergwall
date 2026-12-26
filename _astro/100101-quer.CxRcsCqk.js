@@ -1,0 +1,1 @@
+var e={src:`/bergwall/_astro/100101-quer.CdRapxan.avif`,width:3840,height:2160,format:`avif`};export{e as default};

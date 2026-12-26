@@ -1,1 +1,0 @@
-var e=`/bergwall/_astro/001000-hoch.CIPZCmDI.avif`;export{e as default};

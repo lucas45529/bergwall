@@ -1,0 +1,1 @@
+var e={src:`/bergwall/_astro/101100-hoch.DM6Q8LPr.avif`,width:1290,height:1600,format:`avif`};export{e as default};
